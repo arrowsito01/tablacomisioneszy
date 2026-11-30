@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><title>Tabla de Comisiones</title></head>
+<body class="pre"><div class="grid"></div><div class="sparkles"></div>
+
+<!-- PANTALLA DE INICIO: pide un click (así el navegador permite audio y video con sonido) -->
+<div id="portada" class="portada">
+  <p class="titulo portada-txt">Haz click<br>para entrar</p>
+</div>
+
+<!-- PANTALLA OSCURA: se ve mientras suena audio/inicio.wav, antes del video -->
+<div id="oscuro" class="oscuro">
+  <p class="oscuro-txt">
+    <span style="--d:1.6s">Esta página está hecha para mostrar animaciones para comisiones.</span>
+    <span style="--d:5s">No se trata de un portafolio profesional, por eso me tomo el tiempo de alargarlo con cosas dinámicas.</span>
+    <span class="besos" style="--d:9.5s">¡Besos 💖!</span>
+  </p>
+</div>
+
+<!-- VIDEO DE INTRO (reemplaza video/intro.mp4 por el tuyo) -->
+<div id="intro" class="intro" hidden>
+  <video id="introVideo" src="video/intro.mp4" playsinline preload="auto"></video>
+  <button id="saltar" class="btn sec">SALTAR ▶</button>
+</div>
+
+<!-- Música: vive aquí, por eso no se corta al cambiar de página -->
+<audio id="musica" src="audio/musica.mp3" loop preload="auto"></audio>
+<button class="musica-btn" id="musicaBtn" aria-label="Música">🔊</button>
+
+<!-- VIDEOS DE LOS LADOS (reemplaza video/lado1.mp4 ... lado4.mp4 por los tuyos) -->
+<div class="lados" aria-hidden="true">
+  <video class="lado izq a" src="video/lado1.mp4" poster="img/lados/lado1.png" autoplay muted loop playsinline></video>
+  <video class="lado izq b" src="video/lado2.mp4" poster="img/lados/lado2.png" style="object-position:15% 50%" autoplay muted loop playsinline></video>
+  <video class="lado der a" src="video/lado3.mp4" poster="img/lados/lado3.png" style="object-position:80% 50%" autoplay muted loop playsinline></video>
+  <video class="lado der b" src="video/lado4.mp4" poster="img/lados/lado4.png" autoplay muted loop playsinline></video>
+</div>
+
+<!-- PÁGINA 1: BIENVENIDA -->
+<main id="inicio" class="vista bienvenida activa">
+  <h1 class="titulo">Tabla de<br>Comisiones</h1>
+  <div class="personaje"><video src="video/personaje.webm" width="1000" height="950" autoplay muted loop playsinline></video></div>
+  <a class="btn" href="#reglas">INGRESAR</a>
+</main>
+
+<!-- PÁGINA 2: REGLAS -->
+<main id="reglas" class="vista pagina">
+  <h1 class="titulo">Reglas</h1>
+  <div class="tarjeta"><span class="num">1</span>Las comisiones deben ser pagadas con un anticipo del <b>50%</b>. Después se mostrará la animación con marca de agua, y para recibirla sin ninguna marca debes pagar el otro <b>50%</b>. <b>(NO HAY DEVOLUCIONES)</b></div>
+  <div class="tarjeta"><span class="num">2</span>Las animaciones requieren de <b>3 a 5 días</b> de anticipación obligatoria para poder trabajar bien. Si se necesita una animación urgente, se cobrará un precio extra.</div>
+  <div class="tarjeta"><span class="num">3</span>Mis animaciones las puedes usar para todo, excepto temas políticos o temas que me puedan meter en problemas. Fuera de eso, puedes usar mi trabajo como gustes.</div>
+  <div class="tarjeta"><span class="num">4</span>Si quieres una animación de tu OC, debes proporcionarme el modelo 3D (si es tu avatar de Roblox, yo lo importo a Blender).</div>
+  <div class="tarjeta"><span class="num">5</span>Puedes pedir todos los cambios que quieras totalmente gratis, siempre y cuando sean cambios pequeños. Otro orden en la animación costará un extra.</div>
+  <div class="nav">
+    <a class="btn sec" href="#inicio">← VOLVER</a>
+    <a class="btn" href="#servicios">SIGUIENTE →</a>
+  </div>
+</main>
+
+<!-- PÁGINA 3: QUÉ HAGO / QUÉ NO HAGO -->
+<main id="servicios" class="vista pagina">
+  <div class="columnas">
+    <section class="si">
+      <h2>¿Qué hago?</h2>
+      <ul>
+        <li>OC ANIMATIONS ✅</li>
+        <li>ANIMACIONES DE TUS PERSONAJES FAVORITOS ✅</li>
+        <li>COMERCIALES ✅</li>
+        <li>ANIMACIONES PARA JUEGOS ✅</li>
+      </ul>
+    </section>
+    <section class="no">
+      <h2>¿Qué no hago?</h2>
+      <ul>
+        <li>ANIMACIONES ESTILO MECHA ❌</li>
+        <li>GORE ❌</li>
+        <li>ANIMALES ❌</li>
+        <li>NSFW ❌</li>
+      </ul>
+    </section>
+  </div>
+  <div class="nav">
+    <a class="btn sec" href="#reglas">← VOLVER</a>
+  </div>
+</main>
+
+<script src="js/main.js"></script></body></html>
